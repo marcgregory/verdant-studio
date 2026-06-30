@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verdant Studio</title>
+    <meta
+      name="description"
+      content="A botanical organic landing page with warm editorial typography, tactile textures, and calm wellness-focused product storytelling."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="paper-grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Verdant Studio home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Verdant Studio
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#rituals">Rituals</a>
+        <a href="#ingredients">Ingredients</a>
+        <a href="#membership">Membership</a>
+      </nav>
+      <a class="desktop-action button button-secondary" href="#membership">Reserve</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="sr-only">Open menu</span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#rituals">Rituals</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#membership">Membership</a>
+      <a class="button button-primary" href="#membership">Reserve</a>
+    </nav>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Seasonal botanical care</p>
+          <h1>Plant-led rituals for a softer <em>daily rhythm</em></h1>
+          <p class="hero-text">
+            Small-batch skincare and home botanicals blended for quiet mornings, unhurried evenings, and rooms that feel alive.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#membership">Begin the ritual</a>
+            <a class="button button-secondary" href="#ingredients">Explore notes</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="arch-image">
+            <img src="assets/botanical-studio.png" alt="Sunlit botanical studio with ceramic vessels and fresh stems" />
+          </div>
+          <div class="quote-card" aria-label="Customer quote">
+            <p>"Everything feels composed, calm, and beautifully alive."</p>
+            <span>Field Notes No. 18</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Studio highlights">
+        <div class="stat reveal">
+          <strong>42</strong>
+          <span>seasonal formulas</span>
+        </div>
+        <div class="stat reveal">
+          <strong>91%</strong>
+          <span>plastic-free packaging</span>
+        </div>
+        <div class="stat reveal">
+          <strong>14</strong>
+          <span>partner growers</span>
+        </div>
+        <div class="stat reveal">
+          <strong>4.9</strong>
+          <span>member rating</span>
+        </div>
+      </section>
+
+      <section class="content-section section-shell" id="rituals">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Curated care</p>
+          <h2>Rituals that move with the <em>season</em></h2>
+        </div>
+        <div class="ritual-grid">
+          <article class="ritual-card reveal">
+            <div class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 21c4-4 7-8 7-12a7 7 0 0 0-14 0c0 4 3 8 7 12Z" /><path d="M12 9v8" /><path d="M9 13c1.5.3 2.5 1.2 3 3" /><path d="M15 11c-1.3.2-2.3 1-3 2.5" /></svg>
+            </div>
+            <h3>Morning steep</h3>
+            <p>Mineral mist, cedar hydrosol, and a soft citrus oil for waking skin without hurry.</p>
+          </article>
+          <article class="ritual-card reveal">
+            <div class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 14c5.5 0 10-4.5 10-10 3 2 5 5.3 5 9a8 8 0 0 1-15 4" /><path d="M4 20c2.7-4.7 6.3-7.8 11-9" /></svg>
+            </div>
+            <h3>Evening balm</h3>
+            <p>A cushiony melt of calendula, olive squalane, and clay-toned botanicals.</p>
+          </article>
+          <article class="ritual-card reveal">
+            <div class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 20c5-1 9-5 10-10" /><path d="M5 16c-1.5-4 1.5-9 7-11 3 1 6 4 7 7-3 5.5-8 8.5-12 7" /></svg>
+            </div>
+            <h3>Room tonic</h3>
+            <p>Sage, fig leaf, and warm resin notes that leave spaces feeling gently tended.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="split-section section-shell" id="ingredients">
+        <div class="ingredient-panel reveal">
+          <p class="eyebrow">Ingredient library</p>
+          <h2>Earthy materials, handled with editorial restraint.</h2>
+          <p>
+            Each blend is built from traceable plant matter, cold-pressed oils, mineral clays, and naturally preserved aromatics.
+          </p>
+          <a class="text-link" href="#membership">View membership notes</a>
+        </div>
+        <div class="ingredient-list">
+          <div class="ingredient-item reveal">
+            <span>01</span>
+            <div>
+              <h3>Sage hydrosol</h3>
+              <p>Quietly herbaceous with a clean, green finish.</p>
+            </div>
+          </div>
+          <div class="ingredient-item reveal">
+            <span>02</span>
+            <div>
+              <h3>Terracotta clay</h3>
+              <p>Silky mineral texture, sun-warmed color, gentle polish.</p>
+            </div>
+          </div>
+          <div class="ingredient-item reveal">
+            <span>03</span>
+            <div>
+              <h3>Fig leaf accord</h3>
+              <p>Soft woods, green sap, and a barely sweet botanical edge.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="membership section-shell" id="membership">
+        <div class="membership-card reveal">
+          <p class="eyebrow">Monthly parcel</p>
+          <h2>Receive the next <em>seasonal edit</em></h2>
+          <p>
+            A composed box of two formulas, a studio note, and a tactile sample card. Ships on the first new moon of each month.
+          </p>
+          <form class="signup-form">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" required />
+            <button class="button button-primary" type="submit">Join the list</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Verdant Studio</p>
+      <div>
+        <a href="#top">Top</a>
+        <a href="#rituals">Rituals</a>
+        <a href="#ingredients">Ingredients</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
